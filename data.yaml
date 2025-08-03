@@ -1,0 +1,9 @@
+
+train: C:/Users/vinoj/OneDrive/Documents/drone_full_data/images/train
+val: C:/Users/vinoj/OneDrive/Documents/drone_full_data/images/val
+
+
+nc: 1  
+names: ['drone'] 
+
+  
